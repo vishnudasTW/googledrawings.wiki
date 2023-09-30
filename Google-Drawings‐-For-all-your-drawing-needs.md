@@ -1,4 +1,4 @@
-# Google Drawings- For all your drawing needs 
+## Selected as the 'Article of the month' and published in the Tech Writer's Tribe newsletter
  
 ![image](https://github.com/vishnudasTW/googledrawings/assets/92569350/f00a5a0e-2b6f-4f51-a945-bc598204628e)
 
