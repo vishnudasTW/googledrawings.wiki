@@ -34,3 +34,20 @@ Tech writers usually need to annotate the screenshots to highlight the UI elemen
 ## Collaborative whiteboard 
 
 In the new era of hybrid and remote working, you can use Google Drawings as a collaborative virtual digital wall, where you can pin your post-it notes with text. Share your thoughts and ideas or any other piece of information and stick it as a note on the board. You can share the URL with your friends and colleagues; in real-time, they can view the board and pin the post-it notes to the digital board.
+
+_________________________________________________________________________________________
+
+## Check out the article in the Tech Writer's Tribe newsletter
+
+[Writing & Beyond Edition 10 – September 2023](https://techwriterstribe.com/newsletter/)
+
+[Google Drawings—An Easy Answer to your Drawing Needs](https://techwriterstribe.com/nl_10_google_drw/)
+
+________________________________________________________________________________________
+
+## Download PDF version
+[Vishnu Das_TWT article .pdf](https://github.com/vishnudasTW/googledrawings/files/12774622/Vishnu.Das_TWT.article.pdf)
+
+[Vishnu Das_TWT _article of the month.pdf](https://github.com/vishnudasTW/googledrawings/files/12774627/Vishnu.Das_TWT._article.of.the.month.pdf)
+
+
